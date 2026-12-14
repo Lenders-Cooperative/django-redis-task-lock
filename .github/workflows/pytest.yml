@@ -12,7 +12,7 @@ jobs:
       image: python:3.11
     steps:
       - name: Check out repository
-        uses: thesummitgrp-repo/actions-checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
 
       - name: Install tox
         run: python -m pip install --upgrade pip tox
